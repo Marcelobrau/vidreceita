@@ -1,0 +1,6 @@
+node_modules/
+*.vidreceita/
+vidreceita-compare/
+.demo-tmp/
+.DS_Store
+.env*

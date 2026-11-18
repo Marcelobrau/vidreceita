@@ -1,0 +1,15 @@
+{
+  "name": "vidreceita",
+  "version": "0.1.0",
+  "description": "Find out how a video was made: cuts, rhythm, beats, loudness and a shareable HTML report. Compare your video to a reference. Offline, zero dependencies.",
+  "type": "module",
+  "bin": { "vidreceita": "bin/vidreceita.mjs" },
+  "main": "src/measure.mjs",
+  "exports": { ".": "./src/measure.mjs", "./compare": "./src/compare.mjs", "./report": "./src/report.mjs" },
+  "files": ["bin", "src", "README.md", "LICENSE", "examples"],
+  "scripts": { "test": "node --test test/*.test.mjs" },
+  "engines": { "node": ">=18" },
+  "optionalDependencies": { "ffmpeg-static": "^5.2.0" },
+  "keywords": ["video", "ffmpeg", "analysis", "reels", "shorts", "tiktok", "editing", "scene-detection", "beat-detection", "remotion", "cli", "claude"],
+  "license": "MIT"
+}
