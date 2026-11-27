@@ -69,6 +69,23 @@ Output goes to `<video>.vidreceita/`: `report.html` (self-contained, images embe
 
 Try it without any video: open [`examples/demo-compare.html`](examples/demo-compare.html) and [`examples/demo-report.html`](examples/demo-report.html) (generated from synthetic clips by `examples/make-demo.mjs`).
 
+## Remotion skeleton
+
+```bash
+vidreceita reference.mp4 --remotion my-video
+cd my-video && npm install && npm run dev
+```
+
+You get one placeholder per shot, with the measured durations and cuts. No frames, audio or text from the analysed video are copied. Remotion has [its own license](https://remotion.dev/license).
+
+## MCP server
+
+```bash
+claude mcp add vidreceita -- npx -y vidreceita mcp
+```
+
+Tools: `measure` and `compare`, on local files.
+
 ## As a library
 
 ```js
@@ -106,9 +123,9 @@ This is a tool to **study technique** (pacing, structure, sound), not to copy ot
 
 ## Roadmap
 
-- [ ] Export the recipe as a [Remotion](https://remotion.dev) project skeleton (same shot durations and cuts)
+- [x] Export the recipe as a [Remotion](https://remotion.dev) project skeleton (same shot durations and cuts)
 - [ ] On-screen text and captions with timing
-- [ ] MCP server so agents can call `measure` and `compare`
+- [x] MCP server so agents can call `measure` and `compare`
 - [ ] More languages for the compare advice
 
 ## Development
